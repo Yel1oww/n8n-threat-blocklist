@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-08T13:00:21Z",
-  "strict_count": 5560,
-  "aggressive_count": 66418,
-  "allowlist_skipped": 35,
+  "generated_at": "2026-11-15T13:00:22Z",
+  "strict_count": 6287,
+  "aggressive_count": 69491,
+  "allowlist_skipped": 30,
   "by_source": {
-    "blackbook": 17982,
-    "openphish": 217,
-    "otx": 4615,
-    "threatfox": 42905,
-    "urlhaus": 1191
+    "blackbook": 17980,
+    "openphish": 198,
+    "otx": 4676,
+    "threatfox": 45836,
+    "urlhaus": 1329
   },
-  "tier_1_domains": 42905,
-  "multi_source_domains": 455
+  "tier_1_domains": 45836,
+  "multi_source_domains": 496
 }
